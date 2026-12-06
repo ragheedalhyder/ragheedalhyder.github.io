@@ -1,0 +1,23 @@
+---
+title: "Tunable field-linked s-wave interactions in dipolar fermi mixtures"
+description: "Microwave-shielded dipolar fermions offer a way to combine short-range scattering control with long-range interactions. This work identifies an accessible s-wave resonance in a molecular spin mixture while retaining shielding, and develops a description of the associated scattering and weakly bound tetratomic states."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/dipolar-fermi-mixtures.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors">Jing-Lun Li, Georgios M. Koutentakis, Mateja Hrast, Mikhail Lemeshko, Andreas Schindewolf, <strong>Ragheed Alhyder</strong></p><p class="venue">Communications Physics <strong>9</strong>, 201 (2026)</p><div class="paper-links"><a href="https://doi.org/10.1038/s42005-026-02578-8">DOI</a><a href="https://arxiv.org/abs/2506.23318">arXiv</a><a href="/publications/dipolar-fermi-mixtures.pdf">PDF</a><a href="/assets/citations/dipolar-fermi-mixtures.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Spin mixtures of degenerate fermions are a cornerstone of quantum many-body physics, enabling superfluidity, polarons, and rich spin dynamics through s -wave scattering resonances. Combining them with strong, long-range dipolar interactions provides highly flexible control schemes promising even more exotic quantum phases. Recently, microwave shielding gave access to spin-polarized degenerate samples of dipolar fermionic molecules, where tunable p -wave interactions were enabled by field-linked resonances available only by compromising the shielding (due to experimental limitations). Here, we study the scattering properties of a fermionic dipolar spin mixture and show that a universal s -wave resonance is readily accessible without compromising the shielding. We develop a universal description of the tunable s -wave interaction and weakly bound tetratomic states based on the microwave-field parameters. The s -wave resonance paves the way to stable, controllable and strongly-interacting dipolar spin mixtures of deeply degenerate fermions and supports favorable conditions to reach this regime via evaporative cooling.</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1038/s42005-026-02578-8">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>.</p><h2>Research in context</h2><p>Microwave-shielded dipolar fermions offer a way to combine short-range scattering control with long-range interactions. This work identifies an accessible s-wave resonance in a molecular spin mixture while retaining shielding, and develops a description of the associated scattering and weakly bound tetratomic states.</p><p class="note">Local PDF: Published version. <a href="https://www.nature.com/articles/s42005-026-02578-8.pdf">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1038/s42005-026-02578-8">10.1038/s42005-026-02578-8</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2506.23318">2506.23318</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-dipolar-fermi-mixtures,
+  title = {{Tunable field-linked s-wave interactions in dipolar fermi mixtures}},
+  author = {Jing-Lun Li and Georgios M. Koutentakis and Mateja Hrast and Mikhail Lemeshko and Andreas Schindewolf and Ragheed Alhyder},
+  year = {2026},
+  journal = {Communications Physics},
+  volume = {9},
+  pages = {201},
+  doi = {10.1038/s42005-026-02578-8},
+  eprint = {2506.23318},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2506.23318}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2506.23318">arXiv</a> · <a href="https://doi.org/10.1038/s42005-026-02578-8">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

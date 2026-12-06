@@ -1,0 +1,23 @@
+{
+  "email_display": "ragheed.alhyder (at) ista.ac.at",
+  "profiles": [
+    {
+      "name": "Google Scholar",
+      "title": "Google Scholar profile",
+      "url": "https://scholar.google.com/citations?hl=fr&user=Lqj0RFAAAAAJ&view_op=list_works&sortby=pubdate",
+      "icon": "assets/icons/google-scholar.svg"
+    },
+    {
+      "name": "arXiv",
+      "title": "arXiv publications",
+      "url": "https://arxiv.org/search/?searchtype=author&query=Alhyder%2C+R",
+      "icon": "assets/icons/arxiv.svg"
+    },
+    {
+      "name": "ORCID",
+      "title": "ORCID profile",
+      "url": "https://orcid.org/0000-0002-0853-0714",
+      "icon": "assets/icons/orcid.svg"
+    }
+  ]
+}

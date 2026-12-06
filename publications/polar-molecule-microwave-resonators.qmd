@@ -1,0 +1,19 @@
+---
+title: "Detecting polar molecules with superconducting microwave resonators"
+description: "A hybrid-system study explores electric-dipole coupling between molecules trapped in cryogenic crystals and superconducting microwave resonators. A multimode resonator detects the inversion transitions of ammonia molecules in neon, advancing a route toward molecular interfaces for superconducting quantum circuits."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/polar-molecule-microwave-resonators.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Conference paper</p><p class="authors">Nikolaus de Zordo, Carla Borja-Espinosa, <strong>Ragheed Alhyder</strong>, Jinglun Li, Wenzel Kersten, Andrew Kanagin, Georgios Koutentakis, Florian Kluibenschedl, Mikhail Lemeshko, Johannes M. Fink, Jörg Schmiedmayer, Elena S. Redchenko</p><p class="venue">Quantum 2.0 Conference and Exhibition, QM4D.3 (2026) · Conference paper</p><div class="paper-links"><a href="https://opg.optica.org/abstract.cfm?uri=QUANTUM-2026-QM4D.3">Proceedings</a><a href="/assets/citations/polar-molecule-microwave-resonators.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">A hybrid-system study explores electric-dipole coupling between molecules trapped in cryogenic crystals and superconducting microwave resonators. A multimode resonator detects the inversion transitions of ammonia molecules in neon, advancing a route toward molecular interfaces for superconducting quantum circuits.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://opg.optica.org/abstract.cfm?uri=QUANTUM-2026-QM4D.3">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>Status</dt><dd>Conference paper</dd></dl><details><summary>BibTeX citation</summary><pre><code>@inproceedings{alhyder-polar-molecule-microwave-resonators,
+  title = {{Detecting polar molecules with superconducting microwave resonators}},
+  author = {Nikolaus de Zordo and Carla Borja-Espinosa and Ragheed Alhyder and Jinglun Li and Wenzel Kersten and Andrew Kanagin and Georgios Koutentakis and Florian Kluibenschedl and Mikhail Lemeshko and Johannes M. Fink and Jörg Schmiedmayer and Elena S. Redchenko},
+  year = {2026},
+  booktitle = {Quantum 2.0 Conference and Exhibition},
+  pages = {QM4D.3},
+  url = {https://opg.optica.org/abstract.cfm?uri=QUANTUM-2026-QM4D.3}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://opg.optica.org/abstract.cfm?uri=QUANTUM-2026-QM4D.3">Publisher</a> · <a href="https://research-explorer.ista.ac.at/record/23055">ISTA repository</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

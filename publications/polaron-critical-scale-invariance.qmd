@@ -1,0 +1,21 @@
+---
+title: "Scale invariance of the polaron energy at the Mott-superfluid critical point"
+description: "Ground-state quantum Monte Carlo calculations test whether an impurity can reveal critical behavior in a lattice Bose gas. Finite-size scaling of the impurity energy identifies a scale-invariant value at the Mott–superfluid transition. The extracted exponent and accompanying density correlations motivate further theoretical investigation."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/polaron-critical-scale-invariance.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Accepted article</p><p class="authors">Matija Čufar, <strong>Ragheed Alhyder</strong>, C. J. Bradly, Victor E. Colussi, Georg M. Bruun, Joachim Brand, Alessio Recati</p><p class="venue">Physical Review B (Letter) · Accepted</p><div class="paper-links"><a href="https://arxiv.org/abs/2604.17824">arXiv</a><a href="https://arxiv.org/pdf/2604.17824">PDF</a><a href="/assets/citations/polaron-critical-scale-invariance.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">Ground-state quantum Monte Carlo calculations test whether an impurity can reveal critical behavior in a lattice Bose gas. Finite-size scaling of the impurity energy identifies a scale-invariant value at the Mott–superfluid transition. The extracted exponent and accompanying density correlations motivate further theoretical investigation.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://arxiv.org/abs/2604.17824">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2604.17824">2604.17824</a></dd><dt>Status</dt><dd>Accepted; final volume and article number pending</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-polaron-critical-scale-invariance,
+  title = {{Scale invariance of the polaron energy at the Mott-superfluid critical point}},
+  author = {Matija Čufar and Ragheed Alhyder and C. J. Bradly and Victor E. Colussi and Georg M. Bruun and Joachim Brand and Alessio Recati},
+  year = {2026},
+  journal = {Physical Review B (Letter)},
+  eprint = {2604.17824},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2604.17824},
+  note = {Accepted; final publication details pending}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2604.17824">arXiv</a>. Metadata checked 6 December 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

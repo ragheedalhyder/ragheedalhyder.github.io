@@ -1,0 +1,20 @@
+---
+title: "Engineering SU(N)-Symmetric Hubbard Models with Microwave-Shielded Dipolar Molecules"
+description: "Microwave-shielded polar molecules are used to construct an extended Hubbard model with nearly nuclear-spin-independent interactions. Tuning a microwave field brings neighboring molecules into resonance with a field-linked dimer, enabling doublon fluctuations and separate control of on-site and longer-range interactions."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/su-n-dipolar-hubbard-models.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Preprint</p><p class="authors">Jing-Lun Li, <strong>Ragheed Alhyder</strong>, Andreas Schindewolf, Kaden R. A. Hazzard, Mikhail Lemeshko, Georgios M. Koutentakis</p><p class="venue">arXiv:2607.27107 · Preprint (2026)</p><div class="paper-links"><a href="https://arxiv.org/abs/2607.27107">arXiv</a><a href="/publications/su-n-dipolar-hubbard-models.pdf">PDF</a><a href="/assets/citations/su-n-dipolar-hubbard-models.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Ultracold polar molecules provide strong, long-range interactions that microwave shielding makes tunable and nearly nuclear-spin independent, giving an emergent SU($N$) symmetry. However, extended Hubbard models of polar molecules in optical lattices lack, so far, controllable finite on-site interactions, a key ingredient of strong correlated physics. We show that tuning the Rabi frequency of the microwave coupling can bring two individual molecules (monomers) on neighboring lattice sites into resonance with a field-linked dimer (doublon) on one of the sites, enabling coherent doublon--monomer-pair conversion. In this model, we characterize the key Hubbard parameters and the dimer lifetime, demonstrating that the on-site and off-site interactions can be tuned nearly independently through the microwave amplitude and orientation, respectively. Our results provide a roadmap for implementing SU($N$)-symmetric extended Hubbard models with controllable doublon fluctuations, providing access to quantum-simulation in the strongly dipolar regime.</p><p class="note">Abstract reproduced from the <a href="https://arxiv.org/abs/2607.27107">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>Microwave-shielded polar molecules are used to construct an extended Hubbard model with nearly nuclear-spin-independent interactions. Tuning a microwave field brings neighboring molecules into resonance with a field-linked dimer, enabling doublon fluctuations and separate control of on-site and longer-range interactions.</p><p class="note">Local PDF: arXiv manuscript. <a href="https://arxiv.org/pdf/2607.27107">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2607.27107">2607.27107</a></dd><dt>Status</dt><dd>Preprint; not listed as a peer-reviewed publication</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-su-n-dipolar-hubbard-models,
+  title = {{Engineering SU(N)-Symmetric Hubbard Models with Microwave-Shielded Dipolar Molecules}},
+  author = {Jing-Lun Li and Ragheed Alhyder and Andreas Schindewolf and Kaden R. A. Hazzard and Mikhail Lemeshko and Georgios M. Koutentakis},
+  year = {2026},
+  eprint = {2607.27107},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2607.27107},
+  note = {Preprint}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2607.27107">arXiv</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

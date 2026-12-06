@@ -1,0 +1,8 @@
+/.quarto/
+/_site/
+/.DS_Store
+/tmp/
+**/*.quarto_ipynb
+__pycache__/
+
+/index_files*/

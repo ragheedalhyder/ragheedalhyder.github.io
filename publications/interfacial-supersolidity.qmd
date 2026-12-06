@@ -1,0 +1,23 @@
+---
+title: "Fluctuation-induced supersolidity at the superfluid-solid interface"
+description: "Coupling the modes of a superfluid to phonons in an adjacent solid can destabilize a uniform interface. The resulting density modulation coexists with bulk superfluidity. Analytical and numerical treatments identify interfacial coupling as a possible route to supersolidity without requiring a change to the bulk interaction."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/interfacial-supersolidity.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors">Baptiste Coquinot, <strong>Ragheed Alhyder</strong>, Alberto Cappellaro, Mikhail Lemeshko</p><p class="venue">Physical Review B <strong>114</strong>, L260503 (2026)</p><div class="paper-links"><a href="https://doi.org/10.1103/xfj1-gndb">DOI</a><a href="https://arxiv.org/abs/2512.08739">arXiv</a><a href="/publications/interfacial-supersolidity.pdf">PDF</a><a href="/assets/citations/interfacial-supersolidity.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Supersolidity, combining superfluid and crystalline orders, has been realized in dipolar Bose-Einstein condensates by tuning interatomic interactions. Here we show that supersolidity can also emerge from mode coupling at a superfluid-solid interface, without modifying bulk interactions and for a broad class of superfluids. Using an analytical and numerical treatment of the coupled superfluid and phonon fields, we derive the criterion for a density-modulation instability driven by interfacial coupling and dependent on dimensionality. In superfluid helium, the instability first appears at the roton mode, while in a Bose-Einstein condensate with contact interactions it occurs at the lowest accessible wave vector set by the system size. Beyond the threshold, the ground state acquires an interfacial density modulation while the bulk remains superfluid, forming a hybrid superfluid-supersolid phase. Our results identify interfacial mode coupling as a promising route to supersolidity, enabling the simultaneous exploitation of interfacial supersolid and bulk superfluid quantum properties.</p><p class="note">Abstract reproduced from the <a href="https://arxiv.org/abs/2512.08739">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>Coupling the modes of a superfluid to phonons in an adjacent solid can destabilize a uniform interface. The resulting density modulation coexists with bulk superfluidity. Analytical and numerical treatments identify interfacial coupling as a possible route to supersolidity without requiring a change to the bulk interaction.</p><p class="note">Local PDF: arXiv manuscript. <a href="https://arxiv.org/pdf/2512.08739">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/xfj1-gndb">10.1103/xfj1-gndb</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2512.08739">2512.08739</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-interfacial-supersolidity,
+  title = {{Fluctuation-induced supersolidity at the superfluid-solid interface}},
+  author = {Baptiste Coquinot and Ragheed Alhyder and Alberto Cappellaro and Mikhail Lemeshko},
+  year = {2026},
+  journal = {Physical Review B},
+  volume = {114},
+  pages = {L260503},
+  doi = {10.1103/xfj1-gndb},
+  eprint = {2512.08739},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2512.08739}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://journals.aps.org/prb/abstract/10.1103/xfj1-gndb">Publisher</a> · <a href="https://research-explorer.ista.ac.at/record/23366">ISTA repository</a> · <a href="https://arxiv.org/abs/2512.08739">arXiv</a>. Metadata checked 6 December 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

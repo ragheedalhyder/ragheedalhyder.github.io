@@ -1,0 +1,20 @@
+---
+title: "Kerr-enhanced amplification of three-wave mixing and emergent masing regimes"
+description: "An analytic model combines second- and third-order optical nonlinearities in an electro-optic microresonator. Kerr dressing mixes optical sidebands and changes the effective three-wave-mixing couplings, reducing the amplification threshold. Time-dependent Langevin calculations test the resulting operating regimes."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/kerr-three-wave-mixing.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Preprint</p><p class="authors"><strong>Ragheed Alhyder</strong>, Rishabh Sahu, Johannes M. Fink, Mikhail Lemeshko, Georgios M. Koutentakis</p><p class="venue">arXiv:2601.14726 · Preprint (2026)</p><div class="paper-links"><a href="https://arxiv.org/abs/2601.14726">arXiv</a><a href="/publications/kerr-three-wave-mixing.pdf">PDF</a><a href="/assets/citations/kerr-three-wave-mixing.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Integrated optical microresonators exploiting either second-order ($χ^{(2)}$) or third-order ($χ^{(3)}$) nonlinearities have become key platforms for frequency conversion, low-noise microwave photonics, and quantum entanglement generation. Here, we present an analytic theory of Kerr-enhanced three-wave mixing amplification in an electro-optic microresonator with both $χ^{(2)}$ and $χ^{(3)}$ nonlinearities. We demonstrate that Kerr dressing hybridizes the optical sidebands, renormalizing the $χ^{(2)}$ couplings and detunings. As a result the system exhibits gain in regions where analogous bare $χ^{(2)}$ or $χ^{(3)}$ amplifiers are subthreshold. Time-domain Langevin simulations confirm this threshold reduction, mapping a practical design window for experiments.</p><p class="note">Abstract reproduced from the <a href="https://arxiv.org/abs/2601.14726">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>An analytic model combines second- and third-order optical nonlinearities in an electro-optic microresonator. Kerr dressing mixes optical sidebands and changes the effective three-wave-mixing couplings, reducing the amplification threshold. Time-dependent Langevin calculations test the resulting operating regimes.</p><p class="note">Local PDF: arXiv manuscript. <a href="https://arxiv.org/pdf/2601.14726">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2601.14726">2601.14726</a></dd><dt>Status</dt><dd>Preprint; not listed as a peer-reviewed publication</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-kerr-three-wave-mixing,
+  title = {{Kerr-enhanced amplification of three-wave mixing and emergent masing regimes}},
+  author = {Ragheed Alhyder and Rishabh Sahu and Johannes M. Fink and Mikhail Lemeshko and Georgios M. Koutentakis},
+  year = {2026},
+  eprint = {2601.14726},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2601.14726},
+  note = {Preprint}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2601.14726">arXiv</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

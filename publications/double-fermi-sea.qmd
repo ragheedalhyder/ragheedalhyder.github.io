@@ -1,0 +1,23 @@
+---
+title: "Impurity immersed in a double Fermi sea"
+description: "A variational treatment considers an impurity coupled to two noninteracting Fermi seas. At strong coupling, the lowest-energy state changes discontinuously from a polaron to a trimer. Comparing this transition with the smooth crossover expected in a paired bath isolates the role of Cooper pairing in impurity physics."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/double-fermi-sea.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Xavier Leyronas, Frederic Chevy</p><p class="venue">Physical Review A <strong>102</strong>, 033322 (2020)</p><div class="paper-links"><a href="https://doi.org/10.1103/PhysRevA.102.033322">DOI</a><a href="https://arxiv.org/abs/2004.12759">arXiv</a><a href="https://arxiv.org/pdf/2004.12759">PDF</a><a href="/assets/citations/double-fermi-sea.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">A variational treatment considers an impurity coupled to two noninteracting Fermi seas. At strong coupling, the lowest-energy state changes discontinuously from a polaron to a trimer. Comparing this transition with the smooth crossover expected in a paired bath isolates the role of Cooper pairing in impurity physics.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://arxiv.org/abs/2004.12759">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/PhysRevA.102.033322">10.1103/PhysRevA.102.033322</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2004.12759">2004.12759</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-double-fermi-sea,
+  title = {{Impurity immersed in a double Fermi sea}},
+  author = {Ragheed Alhyder and Xavier Leyronas and Frederic Chevy},
+  year = {2020},
+  journal = {Physical Review A},
+  volume = {102},
+  pages = {033322},
+  doi = {10.1103/PhysRevA.102.033322},
+  eprint = {2004.12759},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2004.12759}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2004.12759">arXiv</a> · <a href="https://doi.org/10.1103/PhysRevA.102.033322">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

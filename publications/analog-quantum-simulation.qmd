@@ -1,0 +1,23 @@
+---
+title: "Multipurpose platform for analog quantum simulation"
+description: "A lithium-6 quantum-gas apparatus brings together optical transport, low-temperature Fermi superfluids and programmable lattice geometries. The platform supports experiments in both continuous and discrete space, with optical access designed for bulk measurements and single-atom imaging."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/analog-quantum-simulation.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors">Shuwei Jin, Kunlun Dai, Joris Verstraten, Maxime Dixmerias, <strong>Ragheed Alhyder</strong>, Christophe Salomon, Bruno Peaudecerf, Tim de Jongh, Tarik Yefsah</p><p class="venue">Physical Review Research <strong>6</strong>, 013158 (2024)</p><div class="paper-links"><a href="https://doi.org/10.1103/PhysRevResearch.6.013158">DOI</a><a href="https://arxiv.org/abs/2304.08433">arXiv</a><a href="/publications/analog-quantum-simulation.pdf">PDF</a><a href="/assets/citations/analog-quantum-simulation.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Atom-based quantum simulators have had many successes in tackling challenging quantum many-body problems, owing to the precise and dynamical control that they provide over the systems&#x27; parameters. They are, however, often optimized to address a specific type of problem. Here, we present the design and implementation of a Li 6 -based quantum gas platform that provides wide-ranging capabilities and is able to address a variety of quantum many-body problems. Our two-chamber architecture relies on a robust combination of gray molasses and optical transport from a laser-cooling chamber to a glass cell with excellent optical access. There, we first create unitary Fermi superfluids in a three-dimensional axially symmetric harmonic trap and characterize them using thermometry, reaching temperatures below 20 nK. This allows us to enter the deep superfluid regime with samples of extreme diluteness, where the interparticle spacing is sufficiently large for direct single-atom imaging. Second, we generate optical lattice potentials with triangular and honeycomb geometry in which we study diffraction of molecular Bose-Einstein condensates, and show how going beyond the Kapitza-Dirac regime allows us to unambiguously distinguish between the two geometries. With the ability to probe quantum many-body physics in both discrete and continuous space, and its suitability for bulk and single-atom imaging, our setup represents an important step towards achieving a wide-scope quantum simulator. Published by the American Physical Society 2024</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1103/PhysRevResearch.6.013158">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>A lithium-6 quantum-gas apparatus brings together optical transport, low-temperature Fermi superfluids and programmable lattice geometries. The platform supports experiments in both continuous and discrete space, with optical access designed for bulk measurements and single-atom imaging.</p><p class="note">Local PDF: Published version. <a href="https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.6.013158/fulltext">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/PhysRevResearch.6.013158">10.1103/PhysRevResearch.6.013158</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2304.08433">2304.08433</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-analog-quantum-simulation,
+  title = {{Multipurpose platform for analog quantum simulation}},
+  author = {Shuwei Jin and Kunlun Dai and Joris Verstraten and Maxime Dixmerias and Ragheed Alhyder and Christophe Salomon and Bruno Peaudecerf and Tim de Jongh and Tarik Yefsah},
+  year = {2024},
+  journal = {Physical Review Research},
+  volume = {6},
+  pages = {013158},
+  doi = {10.1103/PhysRevResearch.6.013158},
+  eprint = {2304.08433},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2304.08433}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2304.08433">arXiv</a> · <a href="https://doi.org/10.1103/PhysRevResearch.6.013158">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

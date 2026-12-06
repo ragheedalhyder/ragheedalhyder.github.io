@@ -1,0 +1,23 @@
+---
+title: "Reflections on future problems in cluster science"
+description: "Contributors to the 2025 DEAMN workshop outline open questions in atomic and molecular cluster science. The article brings together perspectives on future problems across this field rather than presenting a conventional collection of conference proceedings."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/future-cluster-science.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors">Klavs Hansen, Vitaly Kresin, <strong>Ragheed Alhyder</strong>, Mikhail Lemeshko, Michal Fárník, Juraj Fedor, Piero Ferrari, Laura X. Worutowicz, Rick J. Louwerse, Denis Kiawi, Laurens B. F. M. Waters, Sandra M. Lang, Joost M. Bakker, Bernd von Issendorff, Wei Kong, Jannik Mehmel, Rolf Schäfer, Sebastian Pedalino, Bruno E. Ramírez-Galindo, Richard Ferstl, Severin Sindelar, Stefan Gerlich, Markus Arndt, Scott G. Sayres, Lai-Sheng Wang</p><p class="venue">The European Physical Journal D <strong>80</strong>, 50 (2026)</p><div class="paper-links"><a href="https://doi.org/10.1140/epjd/s10053-026-01126-x">DOI</a><a href="https://arxiv.org/abs/2605.03402">arXiv</a><a href="/publications/future-cluster-science.pdf">PDF</a><a href="/assets/citations/future-cluster-science.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">This article is a collection of contributions from speakers at the 2025 DEAMN [Dynamics of Electrons in Atomic and Molecular Nanoclusters] workshop at the Majorana Centre in Erice. Not ordinary contributions to a conference proceeding, this gives a new and different perspective on the work done by the workshop participants.</p><p class="note">Abstract reproduced from the <a href="https://arxiv.org/abs/2605.03402">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>Contributors to the 2025 DEAMN workshop outline open questions in atomic and molecular cluster science. The article brings together perspectives on future problems across this field rather than presenting a conventional collection of conference proceedings.</p><p class="note">Local PDF: arXiv manuscript. <a href="https://arxiv.org/pdf/2605.03402">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1140/epjd/s10053-026-01126-x">10.1140/epjd/s10053-026-01126-x</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2605.03402">2605.03402</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-future-cluster-science,
+  title = {{Reflections on future problems in cluster science}},
+  author = {Klavs Hansen and Vitaly Kresin and Ragheed Alhyder and Mikhail Lemeshko and Michal Fárník and Juraj Fedor and Piero Ferrari and Laura X. Worutowicz and Rick J. Louwerse and Denis Kiawi and Laurens B. F. M. Waters and Sandra M. Lang and Joost M. Bakker and Bernd von Issendorff and Wei Kong and Jannik Mehmel and Rolf Schäfer and Sebastian Pedalino and Bruno E. Ramírez-Galindo and Richard Ferstl and Severin Sindelar and Stefan Gerlich and Markus Arndt and Scott G. Sayres and Lai-Sheng Wang},
+  year = {2026},
+  journal = {The European Physical Journal D},
+  volume = {80},
+  pages = {50},
+  doi = {10.1140/epjd/s10053-026-01126-x},
+  eprint = {2605.03402},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2605.03402}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2605.03402">arXiv</a> · <a href="https://doi.org/10.1140/epjd/s10053-026-01126-x">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

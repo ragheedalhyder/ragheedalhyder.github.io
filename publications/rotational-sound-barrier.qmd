@@ -1,0 +1,20 @@
+---
+title: "Crossing the Rotational Sound Barrier in a Quantum Solvent"
+description: "A molecular rotor driven by an optical centrifuge exchanges angular momentum with a superfluid. A description in the rotating frame reveals resonances and a dissipative rotational sound barrier, connecting strongly driven impurity motion with the excitation spectrum of a quantum solvent."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/rotational-sound-barrier.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Preprint</p><p class="authors">Baptiste Coquinot, Giacomo Bighin, Mikhail Lemeshko, <strong>Ragheed Alhyder</strong></p><p class="venue">arXiv:2608.27030 · Preprint (2026)</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.27030">arXiv</a><a href="/publications/rotational-sound-barrier.pdf">PDF</a><a href="/assets/citations/rotational-sound-barrier.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Molecules embedded in superfluids provide an experimentally controllable platform for investigating impurity physics. Here, we investigate a driven molecule rotating in a superfluid environment, including helium and Bose--Einstein condensates, at rotation frequencies similar to the bath dynamics. Within the experimentally relevant platform of an optical centrifuge, we show that the rotor remains localized up to a characteristic harmonic frequency that can realistically exceed the excitation energies of the bath, enabling access to ultrafast rotating impurities. In the co-rotating frame, the bath excitations experience a rotational Doppler shift, generating angular-momentum-resolved resonances absent in equilibrium angulon theory. We identify a dissipative rotational sound barrier at which the molecule resonantly emits bath excitations and undergoes strong angular momentum exchange with the surrounding medium. Overall, we establish the dynamical phase diagram of the driven rotor in a quantum solvent and introduce a generic platform for investigating fast driven rotating impurities in quantum many-body systems.</p><p class="note">Abstract reproduced from the <a href="https://arxiv.org/abs/2608.27030">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>A molecular rotor driven by an optical centrifuge exchanges angular momentum with a superfluid. A description in the rotating frame reveals resonances and a dissipative rotational sound barrier, connecting strongly driven impurity motion with the excitation spectrum of a quantum solvent.</p><p class="note">Local PDF: arXiv manuscript. <a href="https://arxiv.org/pdf/2608.27030">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2608.27030">2608.27030</a></dd><dt>Status</dt><dd>Preprint; not listed as a peer-reviewed publication</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-rotational-sound-barrier,
+  title = {{Crossing the Rotational Sound Barrier in a Quantum Solvent}},
+  author = {Baptiste Coquinot and Giacomo Bighin and Mikhail Lemeshko and Ragheed Alhyder},
+  year = {2026},
+  eprint = {2608.27030},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.27030},
+  note = {Preprint}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2608.27030">arXiv</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

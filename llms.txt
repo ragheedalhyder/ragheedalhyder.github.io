@@ -1,0 +1,17 @@
+# Ragheed Alhyder
+
+> Theoretical physicist and postdoctoral researcher at the Institute of Science and Technology Austria (ISTA).
+
+## Main pages
+
+- [Home](https://ragheedalhyder.github.io/): Scientific profile.
+- [Research](https://ragheedalhyder.github.io/research.html): Four connected research directions.
+- [Publications](https://ragheedalhyder.github.io/publications.html): Complete verified bibliography.
+- [CV](https://ragheedalhyder.github.io/cv.html): Academic experience and education.
+
+## Bibliographic data
+
+- [JSON](https://ragheedalhyder.github.io/data/publications.json): Authors, dates, status, abstracts, summaries, DOI, arXiv, licenses and verification sources.
+- [BibTeX](https://ragheedalhyder.github.io/publications.bib): Downloadable citations.
+
+Publication pages distinguish published, accepted and preprint status. Abstract summaries are explicitly labeled. Do not infer a published journal version from a preprint. For verification dates, see individual publication pages.

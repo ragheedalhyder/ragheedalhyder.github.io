@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 scripts/build_content.py
+  post-render: python3 scripts/check_site.py
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - publications/*.qmd
+    - cv.qmd
+    - contact.qmd
+    - about.qmd
+    - 404.qmd
+  resources:
+    - assets/icons/
+    - assets/fonts/
+    - assets/citations/
+    - assets/favicon.svg
+    - assets/site-card.png
+    - assets/portrait-ragheed.jpg
+    - assets/ragheed-alhyder-cv.pdf
+    - robots.txt
+    - publications.bib
+    - publications/*.pdf
+    - data/publications.json
+    - llms.txt
+website:
+  title: Ragheed Alhyder
+  site-url: https://ragheedalhyder.github.io
+  description: "Ragheed Alhyder is a theoretical physicist at ISTA, studying quantum impurities, strongly correlated matter, quantum transport, and electron–phonon physics."
+  favicon: assets/favicon.svg
+  open-graph:
+    locale: en_GB
+  twitter-card: false
+  search: false
+  navbar:
+    pinned: true
+    background: "#515b35"
+    foreground: "#ffffff"
+    collapse: false
+    title: Ragheed Alhyder
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    left: "© 2026 Ragheed Alhyder · Theoretical physics"
+
+format:
+  html:
+    theme: cosmo
+    lang: en
+    css: styles-portrait-right.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    code-copy: false
+    highlight-style: none
+    include-in-header: assets/includes/person.html
+    grid:
+      body-width: 1120px
+      margin-width: 0px

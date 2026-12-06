@@ -1,0 +1,21 @@
+---
+title: "Optical centrifuge as a probe of strong dissipative coupling between a molecular rotor and superfluid helium"
+description: "An ultraslow optical centrifuge drives molecules embedded in helium nanodroplets into a regime of strong energy exchange with the solvent. Field-dressed rotational states reach the bath excitation spectrum, allowing molecular alignment and thermalization to probe dissipative coupling at the nanoscale."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/optical-centrifuge-helium.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Accepted article</p><p class="authors">Ian MacPhail-Bartley, Sören E. Mahr, Cameron E. Peters, Baptiste Coquinot, Volker Karle, Giacomo Bighin, <strong>Ragheed Alhyder</strong>, Mikhail Lemeshko, Henrik Stapelfeldt, Valery Milner</p><p class="venue">Nature Communications · Accepted</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.25161">arXiv</a><a href="https://arxiv.org/pdf/2608.25161">PDF</a><a href="/assets/citations/optical-centrifuge-helium.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">An ultraslow optical centrifuge drives molecules embedded in helium nanodroplets into a regime of strong energy exchange with the solvent. Field-dressed rotational states reach the bath excitation spectrum, allowing molecular alignment and thermalization to probe dissipative coupling at the nanoscale.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://arxiv.org/abs/2608.25161">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2608.25161">2608.25161</a></dd><dt>Status</dt><dd>Accepted; final volume and article number pending</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-optical-centrifuge-helium,
+  title = {{Optical centrifuge as a probe of strong dissipative coupling between a molecular rotor and superfluid helium}},
+  author = {Ian MacPhail-Bartley and Sören E. Mahr and Cameron E. Peters and Baptiste Coquinot and Volker Karle and Giacomo Bighin and Ragheed Alhyder and Mikhail Lemeshko and Henrik Stapelfeldt and Valery Milner},
+  year = {2026},
+  journal = {Nature Communications},
+  eprint = {2608.25161},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.25161},
+  note = {Accepted; final publication details pending}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2608.25161">arXiv</a>. Metadata checked 6 December 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

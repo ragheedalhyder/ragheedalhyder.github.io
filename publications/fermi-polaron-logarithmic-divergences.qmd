@@ -1,0 +1,23 @@
+---
+title: "Exploring beyond-mean-field logarithmic divergences in Fermi-polaron energy"
+description: "Diagrammatic perturbation theory is used to identify the origin of logarithmic terms in the energy of an impurity inside an interacting two-component Fermi gas. Resumming bath interactions connects the many-body calculation with a few-body result, clarifying which processes are missed by a mean-field description."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/fermi-polaron-logarithmic-divergences.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Frédéric Chevy, Xavier Leyronas</p><p class="venue">Physical Review A <strong>109</strong>, 033315 (2024)</p><div class="paper-links"><a href="https://doi.org/10.1103/PhysRevA.109.033315">DOI</a><a href="https://arxiv.org/abs/2311.14536">arXiv</a><a href="https://arxiv.org/pdf/2311.14536">PDF</a><a href="/assets/citations/fermi-polaron-logarithmic-divergences.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">Diagrammatic perturbation theory is used to identify the origin of logarithmic terms in the energy of an impurity inside an interacting two-component Fermi gas. Resumming bath interactions connects the many-body calculation with a few-body result, clarifying which processes are missed by a mean-field description.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://arxiv.org/abs/2311.14536">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/PhysRevA.109.033315">10.1103/PhysRevA.109.033315</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2311.14536">2311.14536</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-fermi-polaron-logarithmic-divergences,
+  title = {{Exploring beyond-mean-field logarithmic divergences in Fermi-polaron energy}},
+  author = {Ragheed Alhyder and Frédéric Chevy and Xavier Leyronas},
+  year = {2024},
+  journal = {Physical Review A},
+  volume = {109},
+  pages = {033315},
+  doi = {10.1103/PhysRevA.109.033315},
+  eprint = {2311.14536},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2311.14536}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2311.14536">arXiv</a> · <a href="https://doi.org/10.1103/PhysRevA.109.033315">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

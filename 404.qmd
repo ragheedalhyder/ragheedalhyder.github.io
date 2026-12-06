@@ -1,0 +1,7 @@
+---
+title: "Page not found"
+description: "The requested page could not be found."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+---
+
+The page may have moved. Return to the [home page](/) or browse the [publication list](/publications.html).

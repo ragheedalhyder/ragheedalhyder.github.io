@@ -1,0 +1,23 @@
+---
+title: "Achiral dipoles on a ferromagnet can affect its magnetization direction"
+description: "A minimal electronic model connects the tilt of adsorbed achiral molecules to the preferred magnetization direction of a ferromagnet. Surface spin–orbit coupling and itinerant magnetism provide a mechanism through which even molecules without handedness can modify the magnetic anisotropy of their substrate."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/achiral-dipoles-ferromagnet.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Alberto Cappellaro, Mikhail Lemeshko, Artem G. Volosniev</p><p class="venue">The Journal of Chemical Physics <strong>159</strong>, 104103 (2023)</p><div class="paper-links"><a href="https://doi.org/10.1063/5.0165806">DOI</a><a href="https://arxiv.org/abs/2306.17592">arXiv</a><a href="/publications/achiral-dipoles-ferromagnet.pdf">PDF</a><a href="/assets/citations/achiral-dipoles-ferromagnet.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">We demonstrate the possibility of a coupling between the magnetization direction of a ferromagnet and the tilting angle of adsorbed achiral molecules. To illustrate the mechanism of the coupling, we analyze a minimal Stoner model that includes Rashba spin–orbit coupling due to the electric field on the surface of the ferromagnet. The proposed mechanism allows us to study magnetic anisotropy of the system with an extended Stoner–Wohlfarth model and argue that adsorbed achiral molecules can change magnetocrystalline anisotropy of the substrate. Our research aims to motivate further experimental studies of the current-free chirality induced spin selectivity effect involving both enantiomers.</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1063/5.0165806">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>A minimal electronic model connects the tilt of adsorbed achiral molecules to the preferred magnetization direction of a ferromagnet. Surface spin–orbit coupling and itinerant magnetism provide a mechanism through which even molecules without handedness can modify the magnetic anisotropy of their substrate.</p><p class="note">Local PDF: Published version. <a href="https://research-explorer.ista.ac.at/download/14321/14322/104103_1_5.0165806.pdf">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1063/5.0165806">10.1063/5.0165806</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2306.17592">2306.17592</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-achiral-dipoles-ferromagnet,
+  title = {{Achiral dipoles on a ferromagnet can affect its magnetization direction}},
+  author = {Ragheed Alhyder and Alberto Cappellaro and Mikhail Lemeshko and Artem G. Volosniev},
+  year = {2023},
+  journal = {The Journal of Chemical Physics},
+  volume = {159},
+  pages = {104103},
+  doi = {10.1063/5.0165806},
+  eprint = {2306.17592},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2306.17592}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2306.17592">arXiv</a> · <a href="https://doi.org/10.1063/5.0165806">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

@@ -1,0 +1,9 @@
+---
+title: "About Ragheed Alhyder"
+description: "Ragheed Alhyder, theoretical physicist and postdoctoral researcher at ISTA."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+---
+
+I am a theoretical physicist in the [Lemeshko Group](https://ista.ac.at/en/research/lemeshko-group/) at the Institute of Science and Technology Austria. My work connects quantum impurity physics, strongly correlated matter, molecular interfaces and quantum materials.
+
+Explore my [research](research.qmd), [publications](publications.qmd) and [academic CV](cv.qmd), or find my email on the [home page](index.qmd#contact-email).

@@ -1,0 +1,23 @@
+---
+title: "Mobile impurity probing a two-dimensional superfluid phase transition"
+description: "A mobile impurity is proposed as a probe of the superfluid transition in a two-dimensional Fermi gas. Pairing makes the surrounding gas more compressible and lowers the impurity energy. Near the transition temperature, a rapid energy increase provides a spectroscopic signature of the changing many-body environment."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/impurity-superfluid-transition.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Georg M. Bruun</p><p class="venue">Physical Review A <strong>105</strong>, 063303 (2022)</p><div class="paper-links"><a href="https://doi.org/10.1103/PhysRevA.105.063303">DOI</a><a href="https://arxiv.org/abs/2201.02453">arXiv</a><a href="https://arxiv.org/pdf/2201.02453">PDF</a><a href="/assets/citations/impurity-superfluid-transition.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract · summary</h2><p class="paper-abstract">A mobile impurity is proposed as a probe of the superfluid transition in a two-dimensional Fermi gas. Pairing makes the surrounding gas more compressible and lowers the impurity energy. Near the transition temperature, a rapid energy increase provides a spectroscopic signature of the changing many-body environment.</p><p class="note">A concise summary of the source abstract. Read the original abstract in the <a href="https://arxiv.org/abs/2201.02453">source record</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/PhysRevA.105.063303">10.1103/PhysRevA.105.063303</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2201.02453">2201.02453</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-impurity-superfluid-transition,
+  title = {{Mobile impurity probing a two-dimensional superfluid phase transition}},
+  author = {Ragheed Alhyder and Georg M. Bruun},
+  year = {2022},
+  journal = {Physical Review A},
+  volume = {105},
+  pages = {063303},
+  doi = {10.1103/PhysRevA.105.063303},
+  eprint = {2201.02453},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2201.02453}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2201.02453">arXiv</a> · <a href="https://doi.org/10.1103/PhysRevA.105.063303">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

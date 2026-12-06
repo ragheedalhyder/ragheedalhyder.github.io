@@ -1,0 +1,23 @@
+---
+title: "Phenomenological model of decaying Bose polarons"
+description: "A phenomenological model describes how experimentally accessible Bose-polaron states decay into states involving correlations with several bosons. Combining a small variational basis with a complex interaction strength captures key spectral and time-dependent features of two experiments and provides an intuitive way to interpret line broadening at strong coupling."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/decaying-bose-polarons.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Georg M. Bruun, Thomas Pohl, Mikhail Lemeshko, Artem G. Volosniev</p><p class="venue">Physical Review Research <strong>8</strong>, L012034 (2026)</p><div class="paper-links"><a href="https://doi.org/10.1103/16dk-5dgx">DOI</a><a href="https://arxiv.org/abs/2507.04143">arXiv</a><a href="/publications/decaying-bose-polarons.pdf">PDF</a><a href="/assets/citations/decaying-bose-polarons.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">Cold atom experiments show that a mobile impurity particle immersed in a weakly interacting Bose-Einstein condensate forms a well-defined quasiparticle (Bose polaron) for weak to moderate impurity-boson interaction strengths, whereas a significant line broadening is consistently observed for strong interactions. Motivated by this, we introduce a phenomenological theory based on the assumption that the most relevant states are characterized by the impurity correlated with at most one boson, since they have the largest overlap with the uncorrelated states to which the most common experimental probes couple. These experimentally relevant states can, however, decay to lower energy states characterized by correlations involving multiple bosons, and we model this using a minimal variational wave function combined with a complex impurity-boson interaction strength. We first motivate this approach by comparing to a more elaborate theory that includes correlations with up to two bosons. Our phenomenological model is shown to recover the main results of two recent experiments probing both the spectral and the nonequilibrium properties of the Bose polaron. Our work offers an intuitive framework for analyzing experimental data and highlights the importance of understanding the complicated problem of the Bose polaron decay in a many-body setting.</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1103/16dk-5dgx">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>A phenomenological model describes how experimentally accessible Bose-polaron states decay into states involving correlations with several bosons. Combining a small variational basis with a complex interaction strength captures key spectral and time-dependent features of two experiments and provides an intuitive way to interpret line broadening at strong coupling.</p><p class="note">Local PDF: Published version. <a href="https://harvest.aps.org/v2/journals/articles/10.1103/16dk-5dgx/fulltext">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/16dk-5dgx">10.1103/16dk-5dgx</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2507.04143">2507.04143</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-decaying-bose-polarons,
+  title = {{Phenomenological model of decaying Bose polarons}},
+  author = {Ragheed Alhyder and Georg M. Bruun and Thomas Pohl and Mikhail Lemeshko and Artem G. Volosniev},
+  year = {2026},
+  journal = {Physical Review Research},
+  volume = {8},
+  pages = {L012034},
+  doi = {10.1103/16dk-5dgx},
+  eprint = {2507.04143},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2507.04143}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2507.04143">arXiv</a> · <a href="https://doi.org/10.1103/16dk-5dgx">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

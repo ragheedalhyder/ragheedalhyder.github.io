@@ -1,0 +1,23 @@
+---
+title: "Quantum transport in the presence of a chiral molecular potential"
+description: "A minimal transport model examines a chiral molecular potential on a magnetized two-dimensional surface. Molecular tilt enables different transverse responses for opposite handedness. The analysis separates charge effects that persist without spin–orbit coupling from spin-flip processes that depend on it."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/chiral-quantum-transport.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors"><strong>Ragheed Alhyder</strong>, Mikhail Lemeshko, Alberto Cappellaro</p><p class="venue">The Journal of Chemical Physics <strong>162</strong>, 234106 (2025)</p><div class="paper-links"><a href="https://doi.org/10.1063/5.0271155">DOI</a><a href="https://arxiv.org/abs/2503.14124">arXiv</a><a href="/publications/chiral-quantum-transport.pdf">PDF</a><a href="/assets/citations/chiral-quantum-transport.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">We investigate quantum transport in a two-dimensional electron system coupled to a chiral molecular potential, demonstrating how molecular chirality and orientation affect charge and spin transport properties. We propose a minimal model for realizing true chiral symmetry breaking on a magnetized surface, with a crucial role played by the tilt angle of the molecular dipole with respect to the surface. For non-zero tilting, we show that the Hall response exhibits clear signatures of chirality-induced effects, in both charge- and spin-resolved observables. Concerning the former, tilted enantiomers produce asymmetric Hall conductances and, even more remarkably, the persistence of this feature in the absence of spin–orbit coupling (SOC) signals how the enantiospecific charge response results from electron scattering off the molecular potential. Concerning spin-resolved observables where SOC plays a relevant role, we reveal that chiral symmetry breaking is crucial in enabling spin-flipping processes.</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1063/5.0271155">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>A minimal transport model examines a chiral molecular potential on a magnetized two-dimensional surface. Molecular tilt enables different transverse responses for opposite handedness. The analysis separates charge effects that persist without spin–orbit coupling from spin-flip processes that depend on it.</p><p class="note">Local PDF: Published version. <a href="https://research-explorer.ista.ac.at/download/19880/19881/2025_JourChemicalPhysics_AlHyder.pdf">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1063/5.0271155">10.1063/5.0271155</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2503.14124">2503.14124</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-chiral-quantum-transport,
+  title = {{Quantum transport in the presence of a chiral molecular potential}},
+  author = {Ragheed Alhyder and Mikhail Lemeshko and Alberto Cappellaro},
+  year = {2025},
+  journal = {The Journal of Chemical Physics},
+  volume = {162},
+  pages = {234106},
+  doi = {10.1063/5.0271155},
+  eprint = {2503.14124},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2503.14124}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2503.14124">arXiv</a> · <a href="https://doi.org/10.1063/5.0271155">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```

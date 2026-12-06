@@ -1,0 +1,9 @@
+---
+title: "Contact"
+description: "Contact Ragheed Alhyder at ISTA: professional email, affiliation, ORCID, arXiv and institutional research profile."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+---
+
+```{=html}
+<p class="page-lede">For scientific correspondence and research collaborations.</p><div class="contact-grid"><section><h2>Email</h2><p class="contact-email">ragheed.alhyder (at) ista.ac.at</p><h2>Affiliation</h2><address>Ragheed Alhyder<br>Lemeshko Group<br>Institute of Science and Technology Austria (ISTA)<br>Am Campus 1<br>3400 Klosterneuburg, Austria</address></section><section><h2>Scientific profiles</h2><div class="profile-links"><a href="https://scholar.google.com/citations?hl=fr&amp;user=Lqj0RFAAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" title="Google Scholar profile" aria-label="Google Scholar profile"><img src="/assets/icons/google-scholar.svg" alt="" width="15" height="15"><span>Google Scholar</span></a><a href="https://arxiv.org/search/?searchtype=author&amp;query=Alhyder%2C+R" title="arXiv publications" aria-label="arXiv publications"><img src="/assets/icons/arxiv.svg" alt="" width="15" height="15"><span>arXiv</span></a><a href="https://orcid.org/0000-0002-0853-0714" title="ORCID profile" aria-label="ORCID profile"><img src="/assets/icons/orcid.svg" alt="" width="15" height="15"><span>ORCID</span></a></div></section></div>
+```

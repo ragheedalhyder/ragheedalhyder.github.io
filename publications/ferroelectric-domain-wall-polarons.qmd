@@ -1,0 +1,23 @@
+---
+title: "Domain-Wall Ferroelectric Polarons in a Two-Dimensional Rotor Lattice Model"
+description: "An electron coupled to rotating dipoles on a two-dimensional lattice can organize its environment into a ferroelectric domain wall. Oppositely polarized regions confine the carrier along the wall, connecting polaron formation with a structural instability in a minimal model relevant to soft semiconductors."
+image: "https://ragheedalhyder.github.io/assets/site-card.png"
+body-classes: "publication-page"
+include-in-header: [{"file": "../assets/includes/ferroelectric-domain-wall-polarons.html"}]
+---
+
+```{=html}
+<div class="paper-header"><p class="eyebrow">Journal article</p><p class="authors">Florian Kluibenschedl, Georgios M. Koutentakis, <strong>Ragheed Alhyder</strong>, Mikhail Lemeshko</p><p class="venue">Physical Review Letters <strong>134</strong>, 096302 (2025)</p><div class="paper-links"><a href="https://doi.org/10.1103/PhysRevLett.134.096302">DOI</a><a href="https://arxiv.org/abs/2407.19993">arXiv</a><a href="/publications/ferroelectric-domain-wall-polarons.pdf">PDF</a><a href="/assets/citations/ferroelectric-domain-wall-polarons.bib">BibTeX</a></div></div><div class="paper-body"><h2>Abstract</h2><p class="paper-abstract">We demonstrate the formation of ferroelectric domain-wall polarons in a minimal two-dimensional lattice model of electrons interacting with rotating dipoles. Along the domain wall, the rotors polarize in opposite directions, causing the electron to localize along a particular lattice direction. The rotor-electron coupling is identified as the origin of a structural instability in the crystal that leads to the domain-wall formation via a symmetry-breaking process. Our results provide the first theoretical description of ferroelectric polarons, as discussed in the context of soft semiconductors.</p><p class="note">Abstract reproduced from the <a href="https://doi.org/10.1103/PhysRevLett.134.096302">source article</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Research in context</h2><p>An electron coupled to rotating dipoles on a two-dimensional lattice can organize its environment into a ferroelectric domain wall. Oppositely polarized regions confine the carrier along the wall, connecting polaron formation with a structural instability in a minimal model relevant to soft semiconductors.</p><p class="note">Local PDF: Published version. <a href="https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.134.096302/fulltext">Original file source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h2>Bibliographic details</h2><dl><dt>DOI</dt><dd><a href="https://doi.org/10.1103/PhysRevLett.134.096302">10.1103/PhysRevLett.134.096302</a></dd><dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2407.19993">2407.19993</a></dd><dt>Status</dt><dd>Published</dd></dl><details><summary>BibTeX citation</summary><pre><code>@article{alhyder-ferroelectric-domain-wall-polarons,
+  title = {{Domain-Wall Ferroelectric Polarons in a Two-Dimensional Rotor Lattice Model}},
+  author = {Florian Kluibenschedl and Georgios M. Koutentakis and Ragheed Alhyder and Mikhail Lemeshko},
+  year = {2025},
+  journal = {Physical Review Letters},
+  volume = {134},
+  pages = {096302},
+  doi = {10.1103/PhysRevLett.134.096302},
+  eprint = {2407.19993},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2407.19993}
+}
+</code></pre></details><p class="source-line">Verified sources: <a href="https://arxiv.org/abs/2407.19993">arXiv</a> · <a href="https://doi.org/10.1103/PhysRevLett.134.096302">Publisher</a>. Metadata checked 21 October 2026.</p></div><p class="back-link"><a href="/publications.html">← All publications</a></p>
+```
